@@ -1,6 +1,7 @@
-import * as React from 'react';
+import React from 'react';
 import { makeStyles, Box, MenuItem, Select, Typography } from '@material-ui/core';
 import { ExpandMore } from '@material-ui/icons';
+
 import styles from './styles';
 
 const useStyles = makeStyles(styles);

@@ -6,7 +6,7 @@ const styles = theme => ({
       color: theme.palette.type === 'dark' ? '#6B7199' : '#ff0000',
       fontWeight: '600',
       fontSize: 18,
-      padding: '11px 29px 0 15px',
+      padding: '10px 29px 10px 15px',
       border: theme.palette.type === 'dark' ? '2px solid #313759' : '2px solid #ff0000',
       borderRadius: '30px',
       height: '29px',
@@ -36,21 +36,17 @@ const styles = theme => ({
       },
     },
   },
-  withLabel: {
-    minWidth: 200,
-    '& .MuiSelect-select': {
-      color: theme.palette.type === 'dark' ? 'white' : '#ff0000',
-    },
-    '&:hover .MuiSelect-select': {
-      color: theme.palette.type === 'dark' ? 'white' : '#ff0000',
-    },
-  },
   selectList: {
     color: theme.palette.type === 'dark' ? '#6B7199' : '#ff0000',
     border: theme.palette.type === 'dark' ? '2px solid #313759' : '2px solid #6B7199',
     backgroundColor: theme.palette.type === 'dark' ? '#1B203A' : '#faf6f1',
     padding: '0px',
     margin: '0px',
+  },
+  withLabel: {
+    '& .MuiSelect-select': {
+      color: theme.palette.type === 'dark' ? 'white' : '#ff0000',
+    },
   },
 });
 
