@@ -9,7 +9,7 @@ import Loader from 'components/loader';
 import { byDecimals, convertAmountToRawNumber, stripExtraDecimals } from 'helpers/format';
 import { isEmpty } from 'helpers/utils';
 import reduxActions from 'features/redux/actions';
-import Steps from '../Steps';
+import Steps from 'components/Steps';
 import AssetsImage from 'components/AssetsImage';
 import BoostWidget from '../BoostWidget';
 import FeeBreakdown from '../FeeBreakdown';
