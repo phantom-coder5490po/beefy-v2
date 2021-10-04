@@ -5,12 +5,7 @@ const styles = theme => ({
   stat: {
     paddingTop: theme.spacing(1),
     paddingBottom: theme.spacing(1),
-    paddingRight: theme.spacing(5),
-    paddingLeft: theme.spacing(0),
-    [theme.breakpoints.up('md')]: {
-      paddingRight: theme.spacing(0),
-      paddingLeft: theme.spacing(5),
-    },
+    marginRight: theme.spacing(2),
   },
   value: {
     fontSize: '24px',
