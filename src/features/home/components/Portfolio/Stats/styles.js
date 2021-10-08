@@ -3,14 +3,9 @@ const styles = theme => ({
     display: 'flex',
   },
   stat: {
-    paddingTop: theme.spacing(1),
-    paddingBottom: theme.spacing(1),
-    paddingRight: theme.spacing(5),
-    paddingLeft: theme.spacing(0),
-    [theme.breakpoints.up('md')]: {
-      paddingRight: theme.spacing(0),
-      paddingLeft: theme.spacing(5),
-    },
+    paddingTop: 0,
+    paddingBottom: 0,
+    marginRight: theme.spacing(4),
   },
   value: {
     fontSize: '24px',
@@ -19,9 +14,11 @@ const styles = theme => ({
     color: theme.palette.type === 'dark' ? '#ffffff' : '#ff0000',
   },
   label: {
-    fontSize: '18px',
+    textTransform: 'uppercase',
+    letterSpacing: '1px',
+    fontSize: '14px',
     fontWeight: '600',
-    lineHeight: '24px',
+    lineHeight: '18px',
     display: 'inline-flex',
     color: theme.palette.type === 'dark' ? '#8585A6' : '#ff0000',
   },
