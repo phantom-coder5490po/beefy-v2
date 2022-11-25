@@ -3,7 +3,6 @@ import { Theme } from '@material-ui/core';
 export const styles = (theme: Theme) => ({
   container: {
     ...theme.typography['body-lg-med'],
-    backgroundColor: theme.palette.background.footer,
     paddingBottom: theme.spacing(3),
   },
   icon: { marginRight: theme.spacing(1), height: '24px' },
