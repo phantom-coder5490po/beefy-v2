@@ -8,16 +8,20 @@ export const styles = (theme: Theme) => ({
     borderTop: '2px solid #363B63',
     padding: '24px',
     borderRadius: '0px 0px 12px 12px',
-    [theme.breakpoints.down('md')]: {
-      padding: '16px',
+    [theme.breakpoints.down('sm')]: {
+      display: 'grid',
+      rowGap: '16px',
     },
   },
   items: {
     display: 'flex',
     columnGap: '24px',
     alignItems: 'center',
-    [theme.breakpoints.down('md')]: {
-      display: 'block',
+    [theme.breakpoints.down('sm')]: {
+      flexDirection: 'column' as const,
+      rowGap: '8px',
+      order: 1,
+      alignItems: 'flex-start',
     },
   },
   colorReference: {
@@ -34,7 +38,6 @@ export const styles = (theme: Theme) => ({
     gridTemplateColumns: 'minmax(0,5%) minmax(0,95%)',
   },
   tabsContainer: {
-    marginTop: 10,
     '& .MuiTabs-root': {
       minHeight: '38px',
     },
